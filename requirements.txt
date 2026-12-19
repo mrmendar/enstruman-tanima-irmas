@@ -1,0 +1,30 @@
+# NOT: RTX 3050 Ti (CUDA) için önce PyTorch CUDA sürümünü kurun:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+# Ardından:
+#   pip install -r requirements.txt
+
+# Core Deep Learning
+torch>=2.4.0
+torchvision>=0.19.0
+torchaudio>=2.4.0
+timm>=1.0.9
+
+# Audio Processing
+librosa>=0.10.2
+soundfile>=0.12.1
+audioread>=3.0.1
+scipy>=1.13.0
+
+# Data Science & Evaluation
+numpy>=1.26.4,<2.1.0
+pandas>=2.2.2
+scikit-learn>=1.5.1
+matplotlib>=3.9.2
+seaborn>=0.13.2
+tqdm>=4.66.5
+
+# Interactive Demo UI
+gradio>=4.44.0
+
+# Dataset Download
+requests>=2.32.3

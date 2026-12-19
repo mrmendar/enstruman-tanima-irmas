@@ -1,0 +1,31 @@
+# Dataset and cached features
+data/
+*.wav
+*.mp3
+*.flac
+*.npy
+*.npz
+*.zip
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Trained model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
